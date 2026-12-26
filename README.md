@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 168 AI apps across 11 categories**
+**Total: 169 AI apps across 11 categories**
 
 ## Contents
 
@@ -42,6 +42,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Quock](https://github.com/matteocelani/quock)**: Open-source iOS client for Ollama Cloud, with sign-in via an ollama.com account and on-device chat history.
 - **[Qwen Chat](https://chat.qwen.ai/)**: Alibaba's multilingual assistant powered by the Qwen model family.
 - **[Replika](https://replika.com/)**: AI companion designed for emotional support and conversation practice.
+- **[Reveries](https://github.com/Eldridge-Frost/reveries)**: Free, local-first Android AI companion — Veronica, adult android in the Loft, grows sparks and thoughts between chats; stars/pins, automatic summarization and Lucy's tape carry memory on a temporal bridge, time to first memory is one tap. Memories stay on device, no subscription; CC BY-NC-ND source-available.
 - **[Sen](https://apps.apple.com/us/app/sen-ai-mental-wellness/id6818973571)**: iOS wellness companion: listening, mood tracking and guided breathing in English or Vietnamese, with safety checks and verified local helplines.
 
 ## AI Coding
