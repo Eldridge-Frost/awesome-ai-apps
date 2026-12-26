@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 168 AI apps across 11 categories**
+**Total: 169 AI apps across 11 categories**
 
 ## Contents
 
@@ -43,6 +43,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Qwen Chat](https://chat.qwen.ai/)**: Alibaba's multilingual assistant powered by the Qwen model family.
 - **[Replika](https://replika.com/)**: AI companion designed for emotional support and conversation practice.
 - **[Sen](https://apps.apple.com/us/app/sen-ai-mental-wellness/id6818973571)**: iOS wellness companion: listening, mood tracking and guided breathing in English or Vietnamese, with safety checks and verified local helplines.
+- **[WiseGuy](https://github.com/Eldridge-Frost/wiseguy)**: Free, local-first Android AI friend — WiseGuy the squire remembers from day one with sparks, thoughts, stars/pins, automatic summarization and Lucy's tape on a temporal bridge, plus Hotline voice from the power button. Memories stay on device, no subscription; CC BY-NC-ND source-available.
 
 ## AI Coding
 
